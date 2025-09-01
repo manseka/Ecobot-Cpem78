@@ -1,0 +1,35 @@
+{
+  "speed": "15",
+  "servos": [
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    },
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    },
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    },
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    },
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    },
+    {
+      "min": "0",
+      "max": "180",
+      "position": 90.0
+    }
+  ]
+}
